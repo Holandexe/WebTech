@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 3 - View Page</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-nav">
+        <div class="nav-brand">My Agency</div>
+        <button class="nav-tab active" id="tab-view">All Tours</button>
+    </div>
+
+    <div id="view-page" class="main-container">
+        <aside>
+            <h2>Manage tours</h2>
+            <div class="sort-group">
+                <span class="sort-label">Sort by highest price</span>
+                <label class="switch">
+                    <input type="checkbox" id="sort-toggle" onchange="handleSort()">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <div class="count-group">
+                <h3>Count total price:</h3>
+                <button class="btn-blue" onclick="handleCount()">Count</button>
+                <div class="total-output">
+                    <span>Total sum:</span>
+                    <span id="total-price-display">€0.00</span>
+                </div>
+            </div>
+        </aside>
+        <main>
+            <div class="top-bar">
+                <input type="text" id="search-input" class="search-input" placeholder="Type country...">
+                <button class="btn-outline-blue" onclick="handleSearch()">Search</button>
+                <button class="btn-outline-red" onclick="handleClearSearch()">Clear</button>
+            </div>
+            <div class="grid" id="tours-grid"></div>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

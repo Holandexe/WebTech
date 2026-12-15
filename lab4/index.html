@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 4 - CRUD SPA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-nav">
+        <div class="nav-brand">My Agency</div>
+        <button class="nav-tab active" id="tab-view" onclick="navigate('view')">All Tours</button>
+        <button class="nav-tab" id="tab-create" onclick="navigate('create')">Create Tour</button>
+    </div>
+
+    <!-- Сторінка Перегляду -->
+    <div id="view-page" class="main-container">
+        <aside>
+            <h2>Manage tours</h2>
+            <div class="sort-group">
+                <span class="sort-label">Sort by highest price</span>
+                <label class="switch">
+                    <input type="checkbox" id="sort-toggle" onchange="handleSort()">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <div class="count-group">
+                <h3>Count total price:</h3>
+                <button class="btn-blue" onclick="handleCount()">Count</button>
+                <div class="total-output">
+                    <span>Total sum:</span>
+                    <span id="total-price-display">€0.00</span>
+                </div>
+            </div>
+        </aside>
+        <main>
+            <div class="top-bar">
+                <input type="text" id="search-input" class="search-input" placeholder="Type country...">
+                <button class="btn-outline-blue" onclick="handleSearch()">Search</button>
+                <button class="btn-outline-red" onclick="handleClearSearch()">Clear</button>
+            </div>
+            <div class="grid" id="tours-grid"></div>
+        </main>
+    </div>
+
+    <!-- Сторінка Форми -->
+    <div id="form-page" class="form-container" style="display: none;">
+        <h1 id="form-title">Create tour</h1>
+        <form id="tour-form" onsubmit="handleSubmit(event)">
+            <input type="hidden" id="tour-id">
+
+            <div class="form-group">
+                <label>Country</label>
+                <input type="text" id="country" class="form-control" placeholder="Text..." required>
+            </div>
+
+            <div class="form-group">
+                <label>Duration (days)</label>
+                <input type="number" id="duration" class="form-control" value="7" min="1" required>
+            </div>
+
+            <div class="form-group">
+                <label>Price (€)</label>
+                <input type="number" id="price" class="form-control" value="500" min="1" required>
+            </div>
+
+            <div class="form-group">
+                <label>Photo (optional)</label>
+                <input type="file" id="photo" class="form-control" accept="image/*">
+                <small style="color: #666; margin-top: 5px; display: block;">Залиште порожнім, щоб зберегти поточне фото (при редагуванні)</small>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-blue" id="submit-btn">Submit</button>
+            </div>
+        </form>
+
+        <div id="error-alert" class="alert-error">
+            <strong>Oh snap!</strong> <span id="error-text">Помилка!</span>
+            <button class="close-alert" onclick="hideError()">×</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

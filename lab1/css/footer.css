@@ -1,0 +1,84 @@
+.footer {
+  position: relative;
+  background: linear-gradient(183.41deg, #67C3F3 -8.57%, #5A98F2 82.96%);
+  padding: 80px 0;
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.footer__dots {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 110px;
+  opacity: 0.3;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.footer__container {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.footer__brand {
+  max-width: 390px;
+}
+
+.logo--footer .logo__circle--white {
+  background-color: #FFFFFF;
+  color: #5A98F2;
+}
+
+.logo--footer .logo__text--white {
+  color: #FFFFFF;
+}
+
+.footer__info {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 28px;
+}
+
+.footer__copy {
+  margin-top: 25px;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.footer__nav {
+  display: flex;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+.footer__col {
+  min-width: 140px;
+}
+
+.footer__heading {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #FFFFFF;
+}
+
+.footer__links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer__link {
+  text-decoration: none;
+  color: #FFFFFF;
+  font-weight: 300;
+  font-size: 18px;
+  opacity: 0.85;
+}

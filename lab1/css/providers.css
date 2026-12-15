@@ -1,0 +1,52 @@
+.providers {
+  position: relative;
+  width: 100%;
+  padding: 60px 0 100px 0;
+  background-color: #FFFFFF;
+}
+
+.providers__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.providers__image-wrapper {
+  flex: 1;
+  max-width: 650px;
+}
+
+.providers__image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.providers__content {
+  flex: 1;
+  max-width: 480px;
+}
+
+.providers__title {
+  font-size: 36px;
+  line-height: 56px;
+  color: #000000;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.providers__divider {
+  width: 56px;
+  height: 2px;
+  background-color: #000000;
+  margin-bottom: 30px;
+}
+
+.providers__description {
+  font-size: 18px;
+  line-height: 30px;
+  color: #7D7987;
+  font-weight: 300;
+  margin-bottom: 40px;
+}

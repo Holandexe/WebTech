@@ -1,0 +1,33 @@
+{
+  "nextId": 6,
+  "tours": [
+    {
+      "id": 1,
+      "country": "Іспанія",
+      "duration": 7,
+      "price": 650,
+      "image": "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=300&q=80"
+    },
+    {
+      "id": 2,
+      "country": "Єгипет",
+      "duration": 10,
+      "price": 400,
+      "image": "https://images.unsplash.com/photo-1539650116574-8efeb43e2750?auto=format&fit=crop&w=300&q=80"
+    },
+    {
+      "id": 3,
+      "country": "Туреччина",
+      "duration": 7,
+      "price": 350,
+      "image": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=300&q=80"
+    },
+    {
+      "id": 5,
+      "country": "Греція",
+      "duration": 5,
+      "price": 550,
+      "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=300&q=80"
+    }
+  ]
+}

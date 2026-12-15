@@ -1,0 +1,10 @@
+{
+  "name": "tours-lab5",
+  "version": "1.0.0",
+  "description": "Lab 5: CRUD JavaScript app with REST API (Node.js, no dependencies)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC"
+}

@@ -1,0 +1,140 @@
+:root {
+  --colorWhite: #1F1534;
+}
+
+.header {
+  padding: 30px 0;
+  position: relative;
+  z-index: 100;
+}
+
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 12px;
+}
+
+.logo__circle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 41px;
+  height: 41px;
+  background-color: #458FF6;
+  color: #FFFFFF;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.logo__text {
+  font-size: 24px;
+  font-weight: 700;
+  color: #233348;
+}
+
+.header__menu {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.header__link {
+  text-decoration: none;
+  color: #1F1534;
+  opacity: 0.5;
+  font-size: 18px;
+  transition: opacity 0.2s ease;
+}
+
+.header__link--active,
+.header__link:hover {
+  opacity: 1;
+  font-weight: 700;
+}
+
+.menuCheckbox {
+  display: none;
+}
+
+.menuButton {
+  display: none;
+}
+
+/* ================= МЕДІА-ЗАПИТ ДЛЯ БУРГЕРА ================= */
+@media (max-width: 768px) {
+  .brandLogo,
+  .menuButton {
+    position: relative;
+    z-index: 25;
+  }
+
+  .menuButton {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+  }
+
+  .menuButton span {
+    width: 30px;
+    height: 3px;
+    background-color: var(--colorWhite);
+    transition: all 0.3s ease;
+  }
+
+  .menuCheckbox:checked ~ .menuButton span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+  }
+
+  .menuCheckbox:checked ~ .menuButton span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menuCheckbox:checked ~ .menuButton span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+  }
+
+  .header__nav {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #FFFFFF;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    padding: 30px 20px;
+    border-radius: 0 0 16px 16px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-20px);
+    transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.35s ease, visibility 0.35s;
+    z-index: 20;
+  }
+
+  .menuCheckbox:checked ~ .header__nav {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .header__menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .header__link {
+    font-size: 20px;
+  }
+}

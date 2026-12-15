@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trafalgar - Healthcare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__container">
+      <a href="#" class="logo brandLogo">
+        <span class="logo__circle">T</span>
+        <span class="logo__text">Trafalgar</span>
+      </a>
+
+      <!-- Чекбокс та кнопка меню (без JS) -->
+      <input type="checkbox" id="menu-toggle" class="menuCheckbox">
+      <label for="menu-toggle" class="menuButton" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="header__nav" id="header-nav">
+        <ul class="header__menu">
+          <li class="header__item"><a href="#" class="header__link header__link--active">Home</a></li>
+          <li class="header__item"><a href="#" class="header__link">Find a doctor</a></li>
+          <li class="header__item"><a href="#" class="header__link">Apps</a></li>
+          <li class="header__item"><a href="#" class="header__link">Testimonials</a></li>
+          <li class="header__item"><a href="#" class="header__link">About us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <img src="images/element.png" alt="" class="hero__dots" aria-hidden="true">
+
+      <div class="container hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">Virtual healthcare for you</h1>
+          <p class="hero__description">
+            Trafalgar provides progressive, and affordable healthcare, accessible on mobile and online for everyone
+          </p>
+          <a href="#" class="button button--primary">Consult today</a>
+        </div>
+        <div class="hero__image-wrapper">
+          <img src="images/illustration.png" alt="Healthcare illustration" class="hero__image">
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: LEADING HEALTHCARE PROVIDERS -->
+    <section class="providers">
+      <div class="container providers__container">
+        <div class="providers__image-wrapper">
+          <img src="images/illustration2.png" alt="Leading healthcare providers" class="providers__image">
+        </div>
+        <div class="providers__content">
+          <h2 class="providers__title">Leading healthcare<br>providers</h2>
+          <div class="providers__divider"></div>
+          <p class="providers__description">
+            Trafalgar provides progressive, and affordable healthcare, accessible on mobile and online for everyone. To us, it's not just work. We take pride in the solutions we deliver
+          </p>
+          <a href="#" class="button button--secondary">Learn more</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services">
+      <img src="images/bgelement.png" alt="" class="services__bg-shape" aria-hidden="true">
+      <img src="images/element.png" alt="" class="services__dots-middle" aria-hidden="true">
+      <img src="images/element.png" alt="" class="services__dots-bottom" aria-hidden="true">
+
+      <div class="container">
+        <div class="services__header">
+          <h2 class="services__title">Our services</h2>
+          <div class="services__divider"></div>
+          <p class="services__subtitle">
+            We provide to you the best choices for you. Adjust it to your health needs and make sure your undergo treatment with our highly qualified doctors you can consult with us which type of service is suitable for your health
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="images/servlogo1.png" alt="Search doctor" onerror="this.outerHTML='🔍'">
+            </div>
+            <h3 class="service-card__title">Search doctor</h3>
+            <p class="service-card__text">Choose your doctor from thousands of specialist, general, and trusted hospitals</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="images/servlogo2.png" alt="Online pharmacy" onerror="this.outerHTML='💊'">
+            </div>
+            <h3 class="service-card__title">Online pharmacy</h3>
+            <p class="service-card__text">Buy your medicines with our mobile application with a simple delivery system</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="images/servlogo3.png" alt="Consultation" onerror="this.outerHTML='📱'">
+            </div>
+            <h3 class="service-card__title">Consultation</h3>
+            <p class="service-card__text">Free consultation with our trusted doctors and get the best recommendations</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="images/servlogo4.png" alt="Details info" onerror="this.outerHTML='📋'">
+            </div>
+            <h3 class="service-card__title">Details info</h3>
+            <p class="service-card__text">Free consultation with our trusted doctors and get the best recommendations</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="images/servlogo5.png" alt="Emergency care" onerror="this.outerHTML='🚑'">
+            </div>
+            <h3 class="service-card__title">Emergency care</h3>
+            <p class="service-card__text">You can get 24/7 urgent care for yourself or your children and your lovely family</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <img src="images/servlogo6.png" alt="Tracking" onerror="this.outerHTML='📊'">
+            </div>
+            <h3 class="service-card__title">Tracking</h3>
+            <p class="service-card__text">Track and save your medical history and health data</p>
+          </article>
+        </div>
+
+        <div class="services__action">
+          <a href="#" class="button button--secondary">Learn more</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <img src="images/element.png" alt="" class="footer__dots" aria-hidden="true">
+
+    <div class="container footer__container">
+      <div class="footer__brand">
+        <div class="logo logo--footer">
+          <span class="logo__circle logo__circle--white">T</span>
+          <span class="logo__text logo__text--white">Trafalgar</span>
+        </div>
+        <p class="footer__info">
+          Trafalgar provides progressive, and affordable healthcare, accessible on mobile and online for everyone
+        </p>
+        <p class="footer__copy">©Trafalgar PTY LTD 2020. All rights reserved</p>
+      </div>
+
+      <div class="footer__nav">
+        <details class="footer__accordion">
+          <summary class="footer__heading">Company</summary>
+          <div class="footer__content">
+            <ul class="footer__links">
+              <li><a href="#" class="footer__link">About</a></li>
+              <li><a href="#" class="footer__link">Testimonials</a></li>
+              <li><a href="#" class="footer__link">Find a doctor</a></li>
+              <li><a href="#" class="footer__link">Apps</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="footer__accordion">
+          <summary class="footer__heading">Region</summary>
+          <div class="footer__content">
+            <ul class="footer__links">
+              <li><a href="#" class="footer__link">Indonesia</a></li>
+              <li><a href="#" class="footer__link">Singapore</a></li>
+              <li><a href="#" class="footer__link">Malaysia</a></li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="footer__accordion">
+          <summary class="footer__heading">Help</summary>
+          <div class="footer__content">
+            <ul class="footer__links">
+              <li><a href="#" class="footer__link">Help center</a></li>
+              <li><a href="#" class="footer__link">Contact support</a></li>
+              <li><a href="#" class="footer__link">Instructions</a></li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
